@@ -1,0 +1,3 @@
+SELECT CURRENT_TIMESTAMP;
+show databases;
+show warehouses;
